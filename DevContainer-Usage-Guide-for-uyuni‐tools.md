@@ -1,5 +1,3 @@
-# DevContainer Usage Guide for uyuni-tools
-
 ## Introduction
 
 A **DevContainer** provides a consistent, containerized development environment for the **uyuni-tools** project. This guide explains how to use a DevContainer for **uyuni-tools**, including options for downloading a precompiled container or creating the container from the cloned code. It also highlights the tools that support DevContainers to streamline development workflows.
