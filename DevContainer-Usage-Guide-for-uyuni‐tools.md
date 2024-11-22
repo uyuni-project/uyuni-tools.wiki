@@ -5,6 +5,10 @@ A **DevContainer** provides a consistent, containerized development environment 
 The DevContainer for **uyuni-tools** includes everything you need to start working with the code, such as **Go dependencies**, **linters**, **pre-commit hooks**, and more, ensuring that your development environment is fully configured and ready to go.
 
 ## Using the DevContainer
+DevContainers provide a standardized and reproducible environment for development. They are used in different ways depending on the tools and workflows you prefer. In this section, we will show you some examples of how to use the **DevContainer** with popular development environments such as **Visual Studio Code (VS Code)**, **IntelliJ IDEA Ultimate**, and **GitHub Codespaces**. 
+
+While we provide examples for these tools, we welcome contributions for other tools or workflows that can integrate with the **DevContainer**. Feel free to experiment with different environments and share your improvements with the community!
+
 
 ### 1. Clone the Project
 
